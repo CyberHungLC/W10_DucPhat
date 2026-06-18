@@ -1,0 +1,518 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DC073ACE-808D-48A4-BE7B-017333D46BF2}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>Cyber.InputCustom</RootNamespace>
+    <AssemblyName>Cyber.InputCustom</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>..\..\..\</OutputPath>
+    <DocumentationFile>Cyber.InputCustom.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\..\</OutputPath>
+    <DocumentationFile>Cyber.InputCustom.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>CYBER_ICON.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Cyber.ArApTTPB, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.ArApTTPB.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.ClsDllCalculator, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.ClsDllCalculator.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.ClsTextBox, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.ClsTextBox.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.ClsTxtDateTime, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.ClsTxtDateTime.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Color, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="Cyber.Export">
+      <HintPath>..\..\..\Cyber.Export.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cyber.Fill, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Fill.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.From, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.From.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Input, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Input.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.InputCustomPW, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.InputCustomPW.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.InvoiceMisa, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Cyber.InvoiceMisa\Cyber.InvoiceMisa\obj\x86\Debug\Cyber.InvoiceMisa.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Loading">
+      <HintPath>..\..\..\Cyber.Loading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cyber.Print">
+      <HintPath>..\..\..\Cyber.Print.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cyber.SmLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.SmLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.SmLists, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.SmLists.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Smodb, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Smodb.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Support, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Support.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Voucher, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Voucher.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyber.Workprogress, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Cyber.Workprogress.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.v16.1, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.Data.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v16.1.Core, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.Printing.v16.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v16.1, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.Utils.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v16.1.UI, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.Utils.v16.1.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v16.1, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.XtraBars.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v16.1, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.XtraEditors.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v16.1, Version=16.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DevExpress.XtraGrid.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DO\FrmLocRoPOD.designer.vb">
+      <DependentUpon>FrmLocRoPOD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DO\FrmLocRoPOD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DO\PDN.designer.vb">
+      <DependentUpon>PDN.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DO\PDN.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DO\POD.designer.vb">
+      <DependentUpon>POD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DO\POD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FilterVoucher\Filter_PT1.designer.vb">
+      <DependentUpon>Filter_PT1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FilterVoucher\Filter_PT1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\CPR.designer.vb">
+      <DependentUpon>CPR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\CPR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\NCP.designer.vb">
+      <DependentUpon>NCP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\NCP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\PC1.Designer.vb">
+      <DependentUpon>PC1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\PC1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\PK1.Designer.vb">
+      <DependentUpon>PK1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\PK1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\PT1.Designer.vb">
+      <DependentUpon>PT1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\PT1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GL\PXD.Designer.vb">
+      <DependentUpon>PXD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\PXD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucher.designer.vb">
+      <DependentUpon>FrmPrintVoucher.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucherBN1.Designer.vb">
+      <DependentUpon>FrmPrintVoucherBN1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucherBN1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucherHDK.designer.vb">
+      <DependentUpon>FrmPrintVoucherHDK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintVoucher\FrmPrintVoucherHDK.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\DLH.designer.vb">
+      <DependentUpon>DLH.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\DLH.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDI.designer.vb">
+      <DependentUpon>HDI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInChanDoan.designer.vb">
+      <DependentUpon>FrmInChanDoan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInChanDoan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmMa_Post_DMS.designer.vb">
+      <DependentUpon>FrmMa_Post_DMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmMa_Post_DMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK_Luu.Designer.vb">
+      <DependentUpon>HDK_Luu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK_Luu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK.Designer.vb">
+      <DependentUpon>HDK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmbaoHiem.designer.vb">
+      <DependentUpon>FrmbaoHiem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmbaoHiem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInChuanDoan.designer.vb">
+      <DependentUpon>FrmInChuanDoan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInChuanDoan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInKhamXe.designer.vb">
+      <DependentUpon>FrmInKhamXe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmInKhamXe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDK\FrmUpdateRoHang.designer.vb">
+      <DependentUpon>FrmUpdateRoHang.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDK\FrmUpdateRoHang.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDP.Designer.vb">
+      <DependentUpon>HDP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDS.Designer.vb">
+      <DependentUpon>HDS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HDS\FrmLocRo.designer.vb">
+      <DependentUpon>FrmLocRo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HDS\FrmLocRo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\HPT\HPT.designer.vb">
+      <DependentUpon>HPT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\HPT\HPT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\PT5.Designer.vb">
+      <DependentUpon>PT5.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\PT5.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RO\RVR.designer.vb">
+      <DependentUpon>RVR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\RVR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestCT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestCT.Designer.vb">
+      <DependentUpon>TestCT.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCopy.Designer.vb">
+      <DependentUpon>FrmCopy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmCopy.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Sys.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="DO\FrmLocRoPOD.resx">
+      <DependentUpon>FrmLocRoPOD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DO\PDN.resx">
+      <DependentUpon>PDN.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DO\POD.resx">
+      <DependentUpon>POD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FilterVoucher\Filter_PT1.resx">
+      <DependentUpon>Filter_PT1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\CPR.resx">
+      <DependentUpon>CPR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\NCP.resx">
+      <DependentUpon>NCP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\PC1.resx">
+      <DependentUpon>PC1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\PK1.resx">
+      <DependentUpon>PK1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\PT1.resx">
+      <DependentUpon>PT1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\PXD.resx">
+      <DependentUpon>PXD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintVoucher\FrmPrintVoucher.resx">
+      <DependentUpon>FrmPrintVoucher.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintVoucher\FrmPrintVoucherBN1.resx">
+      <DependentUpon>FrmPrintVoucherBN1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintVoucher\FrmPrintVoucherHDK.resx">
+      <DependentUpon>FrmPrintVoucherHDK.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\DLH.resx">
+      <DependentUpon>DLH.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDI.resx">
+      <DependentUpon>HDI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmInChanDoan.resx">
+      <DependentUpon>FrmInChanDoan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmMa_Post_DMS.resx">
+      <DependentUpon>FrmMa_Post_DMS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK_Luu.resx">
+      <DependentUpon>HDK_Luu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK.resx">
+      <DependentUpon>HDK.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmbaoHiem.resx">
+      <DependentUpon>FrmbaoHiem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmInChuanDoan.resx">
+      <DependentUpon>FrmInChuanDoan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmInKhamXe.resx">
+      <DependentUpon>FrmInKhamXe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDK\FrmUpdateRoHang.resx">
+      <DependentUpon>FrmUpdateRoHang.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDP.resx">
+      <DependentUpon>HDP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDS.resx">
+      <DependentUpon>HDS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HDS\FrmLocRo.resx">
+      <DependentUpon>FrmLocRo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\HPT\HPT.resx">
+      <DependentUpon>HPT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\PT5.resx">
+      <DependentUpon>PT5.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\RVR.resx">
+      <DependentUpon>RVR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestCT.resx">
+      <DependentUpon>TestCT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCopy.resx">
+      <DependentUpon>FrmCopy.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CYBER_ICON.ico" />
+    <None Include="Resources\addfooter_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BE\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

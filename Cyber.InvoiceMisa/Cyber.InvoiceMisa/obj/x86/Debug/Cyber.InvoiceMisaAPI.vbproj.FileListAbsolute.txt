@@ -1,0 +1,34 @@
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.vbprojResolveAssemblyReference.cache
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.Resources.resources
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.ViewPDF.resources
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.vbproj.GenerateResource.Cache
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.exe
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.xml
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.pdb
+D:\DuAn\VFvgc\Cyber.InvoiceMisaAPI.exe
+D:\DuAn\VFvgc\Cyber.InvoiceMisaAPI.pdb
+D:\DuAn\VFvgc\Cyber.InvoiceMisaAPI.xml
+D:\DuAn\VFvgc\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.Form1.resources
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.xml
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.pdb
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.vbprojResolveAssemblyReference.cache
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.vbproj.GenerateResource.Cache
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\Cyber.InvoiceMisaAPI.pdb
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\Cyber.InvoiceMisaAPI.xml
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.dll
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\Cyber.InvoiceMisaAPI.dll
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.Form1.resources
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.Resources.resources
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.ViewPDF.resources
+D:\DỰ ÁN\Dự án VinFast VGC\Bộ Cài\CyberAppGolden9R3_VF_VGC_1503\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.dll.licenses
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.Form1.resources
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.Resources.resources
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\InvoiceMisaAPI.ViewPDF.resources
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.vbproj.GenerateResource.Cache
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.dll.licenses
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.dll
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.xml
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\SM\Cyber.InvoiceMisaAPI\Cyber.InvoiceMisaAPI\obj\x86\Debug\Cyber.InvoiceMisaAPI.pdb
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\Cyber.InvoiceMisaAPI.dll
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\Cyber.InvoiceMisaAPI.pdb
+D:\26.VinFast_VGC\1.CyberAppGolden9R3_VF_VGC\Cyber.InvoiceMisaAPI.xml
