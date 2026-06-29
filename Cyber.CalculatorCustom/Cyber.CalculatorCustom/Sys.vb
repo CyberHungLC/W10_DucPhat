@@ -31,6 +31,9 @@ Public Class Sys
         Select Case M_CP_Name.ToUpper
             'GL
 
+            Case "CP_RoImportDMHLPopupHDK".ToUpper.ToString
+                Frm = New RoimportPopup
+
             Case "CP_UPDATEGIA2".ToUpper.ToString
                 Frm = New RoUpdateGia
             Case "CP_ROIMPORTDMVT".ToUpper.ToString

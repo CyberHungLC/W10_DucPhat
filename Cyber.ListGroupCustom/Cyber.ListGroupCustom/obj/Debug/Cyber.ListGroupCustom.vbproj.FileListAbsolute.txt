@@ -131,3 +131,4 @@ D:\CyberSoft\Win\CyberAppgolden_DucPhatAuto\CyberAppgolden_DucPhatAuto\Cyber.Lis
 D:\CyberSoft\Win\CyberAppgolden_DucPhatAuto\CyberAppgolden_DucPhatAuto\Sm\Cyber.ListGroupCustom\Cyber.ListGroupCustom\obj\Debug\Cyber.ListGroupCustom.DMCOUPON.resources
 D:\CyberSoft\Win\CyberAppgolden_DucPhatAuto\CyberAppgolden_DucPhatAuto\Sm\Cyber.ListGroupCustom\Cyber.ListGroupCustom\obj\Debug\Cyber.ListGroupCustom.DMNHCOUPON.resources
 D:\CyberSoft\Win\CyberAppgolden_DucPhatAuto\CyberAppgolden_DucPhatAuto\Sm\Cyber.ListGroupCustom\Cyber.ListGroupCustom\obj\Debug\Cyber.ListGroupCustom.CDVT.resources
+D:\CyberSoft\Win\CyberAppgolden_DucPhatAuto\CyberAppgolden_DucPhatAuto\Sm\Cyber.ListGroupCustom\Cyber.ListGroupCustom\obj\Debug\Cyber.ListGroupCustom.DMHLPOPUPHDK.resources

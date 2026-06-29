@@ -152,6 +152,12 @@
     <Compile Include="RO\DMHH_LHBH.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="RO\DMHLPOPUPHDK.designer.vb">
+      <DependentUpon>DMHLPOPUPHDK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\DMHLPOPUPHDK.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="RO\DMKX.Designer.vb">
       <DependentUpon>DMKX.vb</DependentUpon>
     </Compile>
@@ -227,6 +233,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="RO\DMHH_LHBH.resx">
       <DependentUpon>DMHH_LHBH.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\DMHLPOPUPHDK.resx">
+      <DependentUpon>DMHLPOPUPHDK.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="RO\DMKX.resx">
       <DependentUpon>DMKX.vb</DependentUpon>

@@ -155,6 +155,12 @@
     <Import Include="System.Xml.Linq" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="3.RO\ROImportPopup.designer.vb">
+      <DependentUpon>ROImportPopup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="3.RO\ROImportPopup.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="3.RO\RoimportDmVT.designer.vb">
       <DependentUpon>RoimportDmVT.vb</DependentUpon>
     </Compile>
@@ -257,6 +263,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="3.RO\ROImportPopup.resx">
+      <DependentUpon>ROImportPopup.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="3.RO\RoimportDmVT.resx">
       <DependentUpon>RoimportDmVT.vb</DependentUpon>
     </EmbeddedResource>
