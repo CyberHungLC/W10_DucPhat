@@ -34,6 +34,9 @@ Public Class Sys
             Case "CP_RoImportDMHLPopupHDK".ToUpper.ToString
                 Frm = New RoimportPopup
 
+            Case "CP_ImportDMVTTTT".ToUpper.ToString
+                Frm = New RoimportDMVTTTT
+
             Case "CP_UPDATEGIA2".ToUpper.ToString
                 Frm = New RoUpdateGia
             Case "CP_ROIMPORTDMVT".ToUpper.ToString

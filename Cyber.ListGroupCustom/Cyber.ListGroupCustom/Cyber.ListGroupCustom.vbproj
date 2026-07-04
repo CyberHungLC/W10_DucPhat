@@ -188,6 +188,12 @@
     <Compile Include="RO\DMVT.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="RO\DMVTTTT.designer.vb">
+      <DependentUpon>DMVTTTT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RO\DMVTTTT.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="RO\DMXE.Designer.vb">
       <DependentUpon>DMXE.vb</DependentUpon>
     </Compile>
@@ -251,6 +257,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="RO\DMVT.resx">
       <DependentUpon>DMVT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RO\DMVTTTT.resx">
+      <DependentUpon>DMVTTTT.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="RO\DMXE.resx">
       <DependentUpon>DMXE.vb</DependentUpon>
