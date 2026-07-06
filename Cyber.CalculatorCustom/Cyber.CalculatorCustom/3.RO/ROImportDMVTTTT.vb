@@ -44,18 +44,13 @@ Public Class RoimportDMVTTTT
         Dim dt As Date
         dt = TxtNgay_Ct1.Value
 
-        MsgBox(1)
-
         Dim _dtMaster As DataTable = tbMaster.Copy()
 
         If _dtMaster.Rows.Count < 1 Then
-            MsgBox(33)
             Exit Sub
-
         End If
-        MsgBox(2)
 
-        Dim _MsgResult = MsgBox("Xác nhận gửi tin nhắn?", vbOKCancel + vbCritical, M_CYBER_VER)
+        Dim _MsgResult = MsgBox("Xác nhận import dữ liệu tồn tối thiểu?", vbOKCancel + vbCritical, M_CYBER_VER)
         If _MsgResult = MsgBoxResult.Ok Then
             V_XN(_dtMaster)
         Else
@@ -79,7 +74,7 @@ Public Class RoimportDMVTTTT
         Dim DtSMSTmp As DataTable = DsSmsTmp.Tables(0).Copy
         DsSmsTmp.Dispose()
         CyberSmodb.SQLTbToTb(_DtDMVTTTT, DtSMSTmp)
-        Dim smKey As String = "1=1"
+        Dim smKey As String = "" 'Đoạn này là điều kiện xoá
         Dim _ImportKey As String = Guid.NewGuid().ToString()
 
         If Not DtSMSTmp.Columns.Contains("ImportKey") Then
@@ -90,7 +85,8 @@ Public Class RoimportDMVTTTT
             dr("ImportKey") = _ImportKey
         Next
 
-        CyberSmodb.V_CyberBulkSaveToSQL(AppConn, Me.Sysvar, M_User_Name, DtSMSTmp, "TmpToDMVTTTT", "", smKey)
+        'CyberSmodb.V_CyberBulkSaveToSQL(AppConn, Me.Sysvar, M_User_Name, DtSMSTmp, "TmpToDMVTTTT", "", smKey)
+        CyberSmodb.V_CyberBulkSaveToSQL(AppConn, Me.Sysvar, M_User_Name, DtSMSTmp, "TmpToDMVTTTT", "", smKey, False)
 
         Dim _Ngay_ct1 As DateTime = TxtNgay_Ct1.Value
 
@@ -100,7 +96,7 @@ Public Class RoimportDMVTTTT
 
         Me.Tag = M_strParameterStore
 
-        Dim DsTmp As DataSet = CyberSmlib.SQLExcuteStoreProcedure(AppConn, "CP_TmpToDMVTTTT_To_DMVTTTT", M_strParameterStore)
+        Dim DsTmp As DataSet = CyberSmlib.SQLExcuteStoreProcedure(AppConn, "CP_ImportDMVTTTT", M_strParameterStore)
         If Not CyberSupport.V_MsgChk(DsTmp.Tables(0), Sysvar, M_LAN) Then
             DsTmp.Dispose()
             Me.Save_OK = False
@@ -111,6 +107,8 @@ Public Class RoimportDMVTTTT
             DsTmp.Dispose()
         End If
         CyberSmlib.FlushMemorySave()
+        Me.Close()
+
     End Sub
 
     Private Sub V_SelectFile(ByVal sender As System.Object, ByVal e As System.EventArgs)
