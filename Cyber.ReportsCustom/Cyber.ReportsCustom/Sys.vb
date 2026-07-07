@@ -27,6 +27,8 @@ Public Class Sys
                 '    'BE ------------------------------------------------------------------------------------------------------------------------------
 
                 'RO ------------------------------------------------------------------------------------------------------------------------------
+            Case "CP_GLBK5".Trim.ToUpper
+                _Return = New GLBK5
 
             Case "CP_ROBCDV_004".Trim.ToUpper
                 _Return = New ROBCDV_004
@@ -51,7 +53,6 @@ Public Class Sys
 
             Case "CP_BCDV_RO_HHBH".Trim.ToUpper
                 _Return = New BCDV_RO_HHBH
-
 
             Case "CP_RO_BH01"
                 _Return = New BH01

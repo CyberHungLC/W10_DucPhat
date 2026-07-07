@@ -151,6 +151,18 @@
     <Compile Include="FGLSO1.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="GL\GLBK5.designer.vb">
+      <DependentUpon>GLBK5.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GL\GLBK5.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLBH_BB13.designer.vb">
+      <DependentUpon>QLBH_BB13.vb</DependentUpon>
+    </Compile>
+    <Compile Include="QLBH_BB13.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="RO\BCDV_005.designer.vb">
       <DependentUpon>BCDV_005.vb</DependentUpon>
     </Compile>
@@ -450,6 +462,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FGLSO1.resx">
       <DependentUpon>FGLSO1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GL\GLBK5.resx">
+      <DependentUpon>GLBK5.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLBH_BB13.resx">
+      <DependentUpon>QLBH_BB13.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="RO\BCDV_005.resx">
       <DependentUpon>BCDV_005.vb</DependentUpon>
